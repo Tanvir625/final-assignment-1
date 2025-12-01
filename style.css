@@ -1,0 +1,262 @@
+* {
+  /* background-color: #f5f5f5; */
+}
+
+.body-bg {
+  background-color: #f5f5f5;
+}
+.menu {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 160px;
+  margin-left: 160px;
+}
+.bd2 {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.btn-signin {
+  font-size: 18px;
+  font-weight: 400;
+  padding: 15px 30px;
+  margin-top: 30px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  border: 1px solid #006a50;
+  border-radius: 10px;
+  color: #006a50;
+}
+.banner {
+  display: flex;
+  margin: 0px 160px;
+  background-color: #c6e4d6;
+  border: none;
+  border-radius: 10px;
+}
+.banner-text {
+  padding: 117px 60px;
+  width: 50%;
+}
+.banner-pic {
+  padding: 80px 60px;
+}
+.banner-text p {
+  font-size: 24px;
+  font-weight: 400;
+  color: #0e0e0e;
+}
+.banner-text h1 {
+  font-size: 56px;
+  font-weight: bold;
+}
+.btn-primary {
+  background-color: #006a50;
+  border: none;
+  color: white;
+  padding: 17px 34px;
+  border-radius: 10px;
+}
+section {
+  margin: 60px 160px;
+}
+.grids {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.grid {
+  width: 25%;
+  border: 1px solid rgb(190, 182, 182);
+  border-radius: 10px;
+  padding: 24px;
+  background-color: #ffffff;
+}
+.vision-grids {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.vision-grid-1 {
+  background-color: #bad2f5;
+  width: 30%;
+  padding: 32px;
+  border-radius: 10px;
+}
+.vision-grid-2 {
+  background-color: #c6e4d6;
+  width: 30%;
+  padding: 32px;
+  border-radius: 10px;
+}
+.vision-grid-3 {
+  background-color: #f7ebcf;
+  width: 30%;
+  padding: 32px;
+  border-radius: 10px;
+}
+
+.btn-blue {
+  padding: 11px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  background-color: #5490f5;
+}
+
+.btn-green {
+  padding: 11px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  background-color: #09a15c;
+}
+.btn-yellow {
+  padding: 11px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffc239;
+}
+.message {
+  background-image: url(assets/quote-bg.png);
+  background-repeat: no-repeat;
+}
+.message-content {
+  padding: 48px 24px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  background-color: #fff;
+  background-image: url(assets/quote-bg.png);
+  background-repeat: no-repeat;
+}
+.tab-head {
+  background-color: #c6e4d6;
+}
+
+.qus {
+  padding: 36px 800px 36px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 1px solid black;
+}
+.ans-head {
+  font-size: 20px;
+  font-weight: 700;
+  border: 1px solid black;
+}
+.ans {
+  font-size: 20px;
+  font-weight: 600;
+  border: 1px solid black;
+  /* padding: 12px 16px; */
+}
+.agree {
+  padding: 12px 16px;
+  background-color: #c6e4d6;
+}
+.opinion-content {
+  border: 1px solid black;
+  background-color: #fff;
+}
+.qus-table {
+  padding: 32px;
+}
+
+.blog {
+  background-color: #fff;
+  display: flex;
+  border: 1px solid white;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+}
+
+.blog-img {
+  padding: 48px;
+  border-radius: 10px;
+}
+
+.btn-primary {
+  padding: 13px 26px;
+  background-color: #006a50;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 18px;
+}
+.donate-amount {
+  display: flex;
+  justify-content: space-between;
+}
+.taka {
+  background-color: #fff;
+  border: 1px solid white;
+  padding: 10px 40px;
+  font-size: 40px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.taka-ot {
+  background-color: #c6e4d6;
+  border: 1px solid white;
+  padding: 10px 40px;
+  font-size: 40px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.donate h1 {
+  font-size: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+.donate p {
+  font-size: 16px;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 32px;
+}
+.donate-input {
+  padding: 20px 720px;
+  max-width: max-content;
+  justify-content: center;
+  width: 100%;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.after-pay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.subs {
+  padding: 90px 400px;
+  background-color: #c6e4d6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.mail-input {
+  padding: 16px 410px 16px 40px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  margin-right: -5px;
+}
+
+.footer {
+  padding: 40px 250px 40px 250px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #fff;
+}
+.footer-social-icon {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
